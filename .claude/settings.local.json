@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlYThlOTgzYi1hZTA2LTRlZTEtODNmZi0wMjk3Nzg3NzJiMTMiLCJlbWFpbCI6ImRvY3RvcjRAaG9zcGl0YWwuY29tIiwicm9sZSI6ImRvY3RvciIsImV4cCI6MTc3NTgyMTIzOSwiaWF0IjoxNzc1ODE5NDM5LCJ0eXBlIjoiYWNjZXNzIn0.qgNDbvZu9MHIgGhIKxLMUCE_yqHnVKYPJCmwfqoGU7E\")",
+      "Bash(docker exec:*)"
+    ]
+  }
+}
